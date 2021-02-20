@@ -9,6 +9,7 @@ Two times per year the food bank implements their food donation campaign. This h
 * [Project to develop](#Project-to-develop)
 * [Requirements](#Requirements)
 * [Technology](#Technology)
+* [Data Catalogues](#Data-Catalogues)
 
 # Overview of current process
 The vans that collect donations from the supermarkets unload the contents to crates. These crates then wait to be weight and enter the "triage" process.
@@ -65,12 +66,6 @@ The goal is to modernize the whole process, with the development of a new softwa
 ## Technology
 The project should be developed in PowerApps, or Xamarin so it works on Mobile phones (to reduce the need to have a working PC for the front scale).
 Database is Azure SQL.
-
-
-### Data input
-### Use of QR codes
-### Reporting
-- realtime view of total weight of this campaign, so it can be projected at the warehouse.
 
 # Data Catalogues
 * [[Supermarket-List]]
