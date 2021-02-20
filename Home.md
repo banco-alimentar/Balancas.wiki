@@ -6,7 +6,7 @@ Two times per year the food bank implements their food donation campaign. This h
 # Overview of process
 The vans that collect donations from the supermarkets unload the contents to crates. These crates then wait to be weight and enter the "triage" process.
 
-
+<img src="https://github.com/banco-alimentar/Balancas/blob/main/Wiki/Images/20190525_152432.jpg" width="600" alt="Crates at warehouse entrance" />
 
 ***
 
