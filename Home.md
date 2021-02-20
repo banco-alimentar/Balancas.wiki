@@ -33,7 +33,9 @@ The crate then goes to the _triage corridor_ and all it's contents are split per
 
 <img src="https://github.com/banco-alimentar/Balancas/blob/main/Wiki/Images/20190525_183816.jpg" width="300" alt="Software" />
 
-For the "Back Scale", the volunteers use an [Excel file](https://github.com/banco-alimentar/Balancas/blob/main/Wiki/Files/Dezembro_2018_%20Etiquetas.BalancaFundo.zip) to track the weights, to produce the summary label to be attached to the crate and to report the total amounts per food type.
+For the "Back Scale", the volunteers use an [Excel file](https://github.com/banco-alimentar/Balancas/blob/main/Wiki/Files/Dezembro_2018_%20Etiquetas.BalancaFundo.zip) to track the weights, to produce the summary label to be attached to the crate and to report the total amounts per food type. 
+
+Once again the crate is weighted on the scale, the weight is added to the excel, and the excel is used to produce a label that is printed and attached to the crate that will then go taken to storage.
 
 <img src="https://github.com/banco-alimentar/Balancas/blob/main/Wiki/Images/WeightFundo.png" width="500" alt="Back Scale Label" />
 
