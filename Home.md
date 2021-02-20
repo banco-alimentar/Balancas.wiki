@@ -25,7 +25,7 @@ The volunteer that is managing the weight station uses a 10+ year old software d
 
 <img src="https://github.com/banco-alimentar/Balancas/blob/main/Wiki/Images/20190525_154800.jpg" width="300" alt="Software" />
 
-The person need to look at the scale and check the weight, and according to the type of crate, needs to calculate the net wight, deducting the weight of the crate which depends on it's type:
+The person needs to look at the scale and check the weight, and according to the type of crate, needs to calculate the net weight, deducting the weight of the crate which depends on it's type:
 
 <img src="https://github.com/banco-alimentar/Balancas/blob/main/Wiki/Images/20190525_164614.jpg" width="300" alt="Software" />
 
