@@ -3,6 +3,13 @@ Welcome to the Balancas wiki!
 # Food Bank Campaigns
 Two times per year the food bank implements their food donation campaign. This happens in May and December. People are invited to donate food when they go to the [[supermarket|Supermarket List]], and that food is then delivered to the food bank where it is stored. The food bank needs to track the weight of deliveries for reporting and controlling. The food is weighted at the entrance of the warehouse (front scale), and at the back after it is split per [[Food Types]] (back scale).
 
+## Table of Content
+
+* [Overview of current process](#Overview-of-current-process)
+* [Project to develop](#Project-to-develop)
+* [Requirements](#Requirements)
+* [Technology](#Technology)
+
 # Overview of current process
 The vans that collect donations from the supermarkets unload the contents to crates. These crates then wait to be weight and enter the "triage" process.
 
@@ -54,10 +61,6 @@ The goal is to modernize the whole process, with the development of a new softwa
   * Total weight per food type, per day, per campaign.
 * Settings page should allow to
   * manage crate weights (that need to be deducted from weight in order to get the net weight).
-
-
-
-### Nice to have
 
 ## Technology
 The project should be developed in PowerApps, or Xamarin so it works on Mobile phones (to reduce the need to have a working PC for the front scale).
