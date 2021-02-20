@@ -7,7 +7,9 @@ Two times per year the food bank implements their food donation campaign. This h
 
 * [Overview of current process](#Overview-of-current-process)
 * [Project to develop](#Project-to-develop)
-  * [Requirements](#Requirements)
+  * [Front scale Requirements](#Front-scale-Requirements)
+  * [Back scale Requirements](#Back-scale-Requirements)
+  * [Reporting Requirements](#Reporting-Requirements)
   * [Technology](#Technology)
 * [Data Catalogues](#Data-Catalogues)
 
@@ -50,18 +52,34 @@ Once again the crate is weighted on the scale, the weight is added to the excel,
 # Project to develop
 The goal is to modernize the whole process, with the development of a new software solution and improved processes.
 
-## Requirements
+## Front scale Requirements
 * Authenticate users against Azure AD of the food bank. Authorization based on AD group.
 * Add data by
   * input weight, supermarket code and crate type
   * [Option] Using [Microsoft Custom Vision](https://azure.microsoft.com/en-us/services/cognitive-services/custom-vision-service/) - take a picture of the crate and the scale and automatically depict the QR code, the number on the scale and the type of crate.
-* be able to update latest inputs by this user.
-* Reporting - Publicly available
-  * Total weight from front scale, for this campaign
-  * Total weigth per supermarket, per day, per campaign.
-  * Total weight per food type, per day, per campaign.
+* be able to update/delete latest inputs by this user (last 3).
+* each addition should log the user that performed it.
 * Settings page should allow to
   * manage crate weights (that need to be deducted from weight in order to get the net weight).
+
+## Back scale Requirements
+* Authenticate users against Azure AD of the food bank. Authorization based on AD group.
+* Add data by
+  * input weight, Food type
+* be able to update/delete latest inputs by this user (last 3).
+* each addition should log the user that performed it.
+* Settings page should allow to
+  * manage crate weights (that need to be deducted from weight in order to get the net weight).
+* Be able to print the crate label
+
+
+## Reporting Requirements
+Reporting could be done via Power Bi or a custom website.
+
+* Publicly available
+* Total weight from front scale, for this campaign
+* Total weight per supermarket, per day, per campaign.
+* Total weight per food type, per day, per campaign.
 
 ## Technology
 The project should be developed in PowerApps, or Xamarin so it works on Mobile phones (to reduce the need to have a working PC for the front scale).
