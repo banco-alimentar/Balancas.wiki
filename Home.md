@@ -1,7 +1,7 @@
 Welcome to the Balancas wiki!
 
 # Food Bank Campaigns
-Two times per year the food bank implements their food donation campaign. This happens in May and December. People are invited to donate food when they go to the supermarket, and that food is then delivered to the food bank where it is stored. The food bank needs to track the weight of deliveries for reporting and controlling.
+Two times per year the food bank implements their food donation campaign. This happens in May and December. People are invited to donate food when they go to the supermarket, and that food is then delivered to the food bank where it is stored. The food bank needs to track the weight of deliveries for reporting and controlling. The food is weighted at the entrance of the warehouse, and at the back after it is split per [food](#Product-Catalogue).
 
 # Overview of current process
 The vans that collect donations from the supermarkets unload the contents to crates. These crates then wait to be weight and enter the "triage" process.
@@ -54,8 +54,8 @@ For the "Back Scale", the volunteers use an [Excel file](https://github.com/banc
 ### Reporting
 - realtime view of total weight of this campaign, so it can be projected at the warehouse.
 
-# Data Catalogue
-|Classe|Nome Produto|
+# Product Catalogue
+|Code|Product Name (in Portuguese)|
 |---|---|
 |1|AÇÚCAR|
 |	2	|	ARROZ	|
