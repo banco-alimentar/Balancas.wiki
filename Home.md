@@ -21,9 +21,9 @@ The crates are then brought to the weight station for measurement. We can measur
 <img src="https://github.com/banco-alimentar/Balancas/blob/main/Wiki/Images/20190525_170115.jpg" width="300" alt="One crate" />
 <img src="https://github.com/banco-alimentar/Balancas/blob/main/Wiki/Images/20190525_171923.jpg" width="300" alt="Two Crates" />
 
-The volunteer that is managing the weight station uses a 10+ year old software developed in VB6 that takes the input of the weight and the supermarket:
+The volunteer that is managing the weight station uses a 10+ year old desktop software developed in VB6 that takes the input of the weight and the supermarket:
 
-<img src="https://github.com/banco-alimentar/Balancas/blob/main/Wiki/Images/20190525_154800.jpg" width="300" alt="Software" />
+<a href="https://github.com/banco-alimentar/Balancas/blob/main/Wiki/Images/20190525_154800.jpg"><img src="https://github.com/banco-alimentar/Balancas/blob/main/Wiki/Images/20190525_154800.jpg" width="300" alt="Software" target="_blank"/></a>
 
 The person needs to look at the scale and check the weight, and according to the type of crate, needs to calculate the net weight, deducting the weight of the crate which depends on it's type:
 
