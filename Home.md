@@ -7,8 +7,8 @@ Two times per year the food bank implements their food donation campaign. This h
 
 * [Overview of current process](#Overview-of-current-process)
 * [Project to develop](#Project-to-develop)
-* [Requirements](#Requirements)
-* [Technology](#Technology)
+  * [Requirements](#Requirements)
+  * [Technology](#Technology)
 * [Data Catalogues](#Data-Catalogues)
 
 # Overview of current process
