@@ -70,10 +70,5 @@ Database is Azure SQL.
 - realtime view of total weight of this campaign, so it can be projected at the warehouse.
 
 # Data Catalogues
-
-## Supermarket
-[Arbitrary Link Text](Wiki Page Name)
-[Supermarket-List](Supermaket list)
-
-## Product Catalogue
-[[Food Types|WikiPage]]
+* [[Supermarket-List]]
+* [[Food Types]]
