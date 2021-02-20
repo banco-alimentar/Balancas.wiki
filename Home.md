@@ -1,7 +1,7 @@
 Welcome to the Balancas wiki!
 
 # Food Bank Campaigns
-Two times per year the food bank implements their food donation campaign. This happens in May and December. People are invited to donate food when they go to the supermarket, and that food is then delivered to the food bank where it is stored. The food bank needs to track the weight of deliveries for reporting and controlling. The food is weighted at the entrance of the warehouse (front scale), and at the back after it is split per [food](#Product-Catalogue) (back scale).
+Two times per year the food bank implements their food donation campaign. This happens in May and December. People are invited to donate food when they go to the supermarket, and that food is then delivered to the food bank where it is stored. The food bank needs to track the weight of deliveries for reporting and controlling. The food is weighted at the entrance of the warehouse (front scale), and at the back after it is split per [[Food Types]] (back scale).
 
 # Overview of current process
 The vans that collect donations from the supermarkets unload the contents to crates. These crates then wait to be weight and enter the "triage" process.
