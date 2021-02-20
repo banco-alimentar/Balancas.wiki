@@ -28,8 +28,9 @@ The person need to look at the scale and check the weight, and according to the 
 
 <img src="https://github.com/banco-alimentar/Balancas/blob/main/Wiki/Images/20190525_164614.jpg" width="300" alt="Software" />
 
+The crate then goes to the _triage corridor_ and all it's contents are split per type of food. Rice to one side, sugar to another, etc. At the other side of the _triage corridor_ we have crates with one type of food, that also need to be weighted.
 
-
+<img src="https://github.com/banco-alimentar/Balancas/blob/main/Wiki/Images/20190525_183816.jpg" width="300" alt="Software" />
 
 ***
 ## Current features
