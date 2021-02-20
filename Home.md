@@ -1,7 +1,7 @@
 Welcome to the Balancas wiki!
 
 # Food Bank Campaigns
-Two times per year the food bank implements their food donation campaign. This happens in May and December. People are invited to donate food when they go to the supermarket, and that food is then delivered to the food bank where it is stored. The food bank needs to track the weight of deliveries for reporting and controlling. The food is weighted at the entrance of the warehouse, and at the back after it is split per [food](#Product-Catalogue).
+Two times per year the food bank implements their food donation campaign. This happens in May and December. People are invited to donate food when they go to the supermarket, and that food is then delivered to the food bank where it is stored. The food bank needs to track the weight of deliveries for reporting and controlling. The food is weighted at the entrance of the warehouse (front scale), and at the back after it is split per [food](#Product-Catalogue) (back scale).
 
 # Overview of current process
 The vans that collect donations from the supermarkets unload the contents to crates. These crates then wait to be weight and enter the "triage" process.
@@ -35,21 +35,34 @@ The crate then goes to the _triage corridor_ and all it's contents are split per
 
 For the "Back Scale", the volunteers use an [Excel file](https://github.com/banco-alimentar/Balancas/blob/main/Wiki/Files/Dezembro_2018_%20Etiquetas.BalancaFundo.zip) to track the weights, to produce the summary label to be attached to the crate and to report the total amounts per food type. 
 
-Once again the crate is weighted on the scale, the weight is added to the excel, and the excel is used to produce a label that is printed and attached to the crate that will then go taken to storage.
+Once again the crate is weighted on the scale, the weight is added to the excel, and the excel is used to produce a label that is printed and attached to the crate that will then go to storage.
 
 <img src="https://github.com/banco-alimentar/Balancas/blob/main/Wiki/Images/WeightFundo.png" width="500" alt="Back Scale Label" />
 
-
-***
-## Current features
-- input data
-- send sms
-
 # Project to develop
+The goal is to modernize the whole process, with the development of a new software solution and improved processes.
+
+## Requirements
+* Authenticate users against Azure AD of the food bank. Authorization based on AD group.
+* Add data by
+  * input weight, supermarket code and crate type
+  * [Option] Using [Microsoft Custom Vision](https://azure.microsoft.com/en-us/services/cognitive-services/custom-vision-service/) - take a picture of the crate and the scale and automatically depict the QR code, the number on the scale and the type of crate.
+* be able to update latest inputs by this user.
+* Reporting - Publicly available
+  * Total weight from front scale, for this campaign
+  * Total weigth per supermarket, per day, per campaign.
+  * Total weight per food type, per day, per campaign.
+* Settings page should allow to
+  * manage crate weights (that need to be deducted from weight in order to get the net weight).
+
+
+
+### Nice to have
 
 ## Technology
+The project should be developed in PowerApps, or Xamarin so it works on Mobile phones (to reduce the need to have a working PC for the front scale).
+Database is Azure SQL.
 
-## Improvements
 
 ### Data input
 ### Use of QR codes
