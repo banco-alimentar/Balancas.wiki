@@ -10,8 +10,26 @@ The vans that collect donations from the supermarkets unload the contents to cra
 
 According to where the van came from, a label is attached to the crate identifying the supermarket and it's internal code.
 
-
 <img src="https://github.com/banco-alimentar/Balancas/blob/main/Wiki/Images/20190525_152442.jpg" width="600" alt="Crates with label" />
+
+These labels are previously created and need to be ready to be added to the crate:
+
+<img src="https://github.com/banco-alimentar/Balancas/blob/main/Wiki/Images/20190525_153211.jpg" width="400" alt="label" />
+
+The crates are then brought to the weight station for measurement. We can measure one at a time, or two at once
+
+<img src="https://github.com/banco-alimentar/Balancas/blob/main/Wiki/Images/20190525_170115.jpg" width="300" alt="One crate" />
+<img src="https://github.com/banco-alimentar/Balancas/blob/main/Wiki/Images/20190525_171923.jpg" width="300" alt="Two Crates" />
+
+The volunteer that is managing the weight station uses a 10+ year old software developed in VB6 that takes the input of the weight and the supermarket:
+<img src="https://github.com/banco-alimentar/Balancas/blob/main/Wiki/Images/20190525_171923.jpg" width="300" alt="Software" />
+
+The person need to look at the scale and check the weight, and according to the type of crate, needs to calculate the net wight, deducting the weight of the crate which depends on it's type:
+
+<img src="https://github.com/banco-alimentar/Balancas/blob/main/Wiki/Images/20190525_164614.jpg" width="300" alt="Software" />
+
+
+
 
 ***
 ## Current features
