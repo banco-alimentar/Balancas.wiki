@@ -53,12 +53,18 @@ Once again the crate is weighted on the scale, the weight is added to the excel,
 The goal is to modernize the whole process, with the development of a new software solution and improved processes.
 
 ## Front scale Requirements
+Moving forward we would like to use QR codes to identify each Crates. Ahead of time each crate will have an associated QR code. Since a crate is used multiple times during the campaign, we need to identify from what supermarket it load came from. That association needs to be made when good are unloaded from the van.
+
 * Authenticate users against Azure AD of the food bank. Authorization based on AD group.
-* Add data by
-  * input weight, supermarket code and crate type
-  * [Option] Using [Microsoft Custom Vision](https://azure.microsoft.com/en-us/services/cognitive-services/custom-vision-service/) - take a picture of the crate and the scale and automatically depict the QR code, the number on the scale and the type of crate.
-* be able to update/delete latest inputs by this user (last 3).
-* each addition should log the user that performed it.
+* Attach crate to supermarket (Only specific users can perform this) 
+* Manage weight (Only specific users can perform this) 
+  * Add data:
+    * Manually: input weight, supermarket code and crate type
+    * [Option] use camera to scan supermarket QR code.
+    * [Option] Using [Microsoft Custom Vision](https://azure.microsoft.com/en-us/services/cognitive-services/custom-vision-service/) - take a picture of the crate and the scale and automatically depict the QR code, the number on the scale and the type of crate.
+  * be able to update/delete latest inputs by this user (last 3).
+  * each addition should log the user that performed it.
+  * Publish weight to Twitter with Total of this weight, total of the day and total of the campaign. (make it possible for volunteers that are responsible for a supermarket to follow the weights via twitter).
 * Settings page should allow to
   * manage crate weights (that need to be deducted from weight in order to get the net weight).
 
@@ -66,21 +72,22 @@ The goal is to modernize the whole process, with the development of a new softwa
 * Authenticate users against Azure AD of the food bank. Authorization based on AD group.
 * Add data by
   * input weight, Food type
+  * [Option] Using [Microsoft Custom Vision](https://azure.microsoft.com/en-us/services/cognitive-services/custom-vision-service/) - take a picture of the crate and the scale and automatically depict the food type and weight.
 * be able to update/delete latest inputs by this user (last 3).
 * each addition should log the user that performed it.
+* Be able to print the crate label
+* Publish weight to Twitter
 * Settings page should allow to
   * manage crate weights (that need to be deducted from weight in order to get the net weight).
-* Be able to print the crate label
-
 
 ## Reporting Requirements
 Reporting could be done via Power Bi or a custom website.
-
-* Publicly available
+* Should be publicly available
 * Total weight from front scale, for this campaign
 * Total weight per supermarket, per day, per campaign.
 * Total weight per food type, per day, per campaign.
 
+* Enable notifications when there are additions. Could be per supermarket, per scale (back or front).
 ## Technology
 The project should be developed in PowerApps, or Xamarin so it works on Mobile phones (to reduce the need to have a working PC for the front scale).
 Database is Azure SQL.
