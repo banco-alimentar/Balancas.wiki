@@ -57,6 +57,7 @@ Moving forward we would like to use QR codes to identify each Crates. Ahead of t
 
 * Authenticate users against Azure AD of the food bank. Authorization based on AD group.
 * Attach crate to supermarket (Only specific users can perform this) 
+  * when unloading the van, we scan the crate's QR code and we select from a drop down the supermarket (or enter manually it's code ) that the driver tells us.
 * Manage weight (Only specific users can perform this) 
   * Add data:
     * Manually: input weight, supermarket code and crate type
@@ -86,6 +87,9 @@ Reporting could be done via Power Bi or a custom website.
 * Total weight from front scale, for this campaign
 * Total weight per supermarket, per day, per campaign.
 * Total weight per food type, per day, per campaign.
+* Past Campaigns (nice to have)
+  * compare this campaign with the campaign during same period last year and previous years.
+  * implement a series of reports that are currently supported in Excel. Move them to Power PI, make them public.
 
 * Enable notifications when there are additions. Could be per supermarket, per scale (back or front).
 ## Technology
